@@ -1,0 +1,6 @@
+{
+  "name": "HERFIT",
+  "description": "A local-first baby-pink fitness and wellness web app with workout planning, animated exercises, nutrition, weight, water, analytics, and journaling.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
